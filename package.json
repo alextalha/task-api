@@ -1,0 +1,22 @@
+{
+    "name": "rocketseat-task-api",
+    "version": "1.0.0",
+    "description": "API de gerenciamento de tarefas em Node.js sem frameworks",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "keywords": [
+        "nodejs",
+        "api",
+        "tasks",
+        "crud",
+        "csv"
+    ],
+    "author": "Alex",
+    "license": "ISC",
+    "dependencies": {
+        "csv-parse": "^5.5.2"
+    }
+}
